@@ -1,0 +1,21 @@
+{
+  "name": "md-shefo-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MD | SHEFO SYSTEM Discord bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.0",
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.4.7",
+    "jimp": "^1.6.0",
+    "play-dl": "^1.9.7"
+  }
+}
